@@ -42,10 +42,10 @@ PS C:\dev\diniz> Get-Projects
   Python · PostgreSQL · JWT · Docker · Django · Render · Sentry · Vercel
   github.com/Diniz-J/Diario-Escolar
 
-→ toylm_music
-  Char-level Transformer built from scratch to study LLM internals — trained on curated Portuguese lyrics corpus.
-  Python · PyTorch · NumPy · Transformer architecture · char-level tokenization
-  github.com/Diniz-J/toylm_music
+→ whatsbot_ia
+  Multi-tenant WhatsApp automation SaaS for small businesses — one codebase, two attendance tiers (rule-based bot and grounded LLM) switched per tenant by config.
+  Python · Django · Django REST Framework · Celery · Redis · PostgreSQL · WhatsApp Cloud API
+  github.com/Diniz-J/whatsbot_ia
 
 → estrofe_lm
   Small Language Model (~18M params) with BPE tokenization and multi-artist Portuguese lyrics corpus. Successor of toylm_music.
