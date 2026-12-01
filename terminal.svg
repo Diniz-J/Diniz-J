@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="956" height="1850" viewBox="0 0 956 1850" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect x="0" y="0" width="956" height="1850" rx="10" fill="#1a1b26"/>
+<rect x="0" y="0" width="956" height="44" rx="10" fill="#16161e"/>
+<rect x="0" y="34" width="956" height="10" fill="#16161e"/>
+<circle cx="22" cy="22" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="22" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="22" r="6" fill="#27c93f"/>
+<text x="478.0" y="27" text-anchor="middle" font-size="13" fill="#787c99">diniz@dev: ~</text>
+<text x="24" y="66" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">whoami</tspan></text>
+<text x="24" y="92" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Rodrigo Diniz · backend &amp; infra dev who ships and keeps it running</tspan></text>
+<text x="24" y="144" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">echo </tspan><tspan fill="#bb9af7">$ROLE</tspan></text>
+<text x="24" y="170" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">backend &amp; infrastructure engineer · devops enthusiast</tspan></text>
+<text x="24" y="222" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">about/description</tspan></text>
+<text x="24" y="248" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Building production APIs and AWS infrastructure.</tspan></text>
+<text x="24" y="274" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Go-first mindset with clean architecture, async patterns,</tspan></text>
+<text x="24" y="300" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">systems that dont break at 3am.</tspan></text>
+<text x="24" y="352" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">about/focus</tspan></text>
+<text x="24" y="378" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Scalable REST APIs · Observability · Cloud Infrastructure</tspan></text>
+<text x="24" y="430" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">stack/languages</tspan></text>
+<text x="24" y="456" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Go · Python · PHP</tspan></text>
+<text x="24" y="508" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">stack/frameworks</tspan></text>
+<text x="24" y="534" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Fiber · Gin · Mux · Django · FastAPI · Slim</tspan></text>
+<text x="24" y="586" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">stack/databases</tspan></text>
+<text x="24" y="612" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">PostgreSQL · MySQL · MongoDB</tspan></text>
+<text x="24" y="664" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">stack/infrastructure</tspan></text>
+<text x="24" y="690" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">AWS · Oracle · Digital Ocean · Docker · Kubernetes · Terraform · Ansible</tspan></text>
+<text x="24" y="742" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">stack/observability</tspan></text>
+<text x="24" y="768" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">Grafana · Loki · Prometheus · SonarQube · Sentry</tspan></text>
+<text x="24" y="820" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">stack/ml</tspan></text>
+<text x="24" y="846" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">PyTorch · Transformer architecture · tiktoken · BPE tokenization · nanoGPT</tspan></text>
+<text x="24" y="898" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">ls </tspan><tspan fill="#e0af68">projects/</tspan></text>
+<text x="24" y="924" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">→ </tspan><tspan fill="#7dcfff" font-weight="700">CRM-Terreiro</tspan></text>
+<text x="24" y="950" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">  Terreiro management API (members, events, attendance) on a modular layered Go backend.</tspan></text>
+<text x="24" y="976" font-size="15" xml:space="preserve"><tspan fill="#565f89">  Go · Fiber v2 · MySQL · Docker</tspan></text>
+<text x="24" y="1002" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">  github.com/Diniz-J/CRM-Terreiro</tspan></text>
+<text x="24" y="1054" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">→ </tspan><tspan fill="#7dcfff" font-weight="700">Diario-Escolar</tspan></text>
+<text x="24" y="1080" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">  Full-stack school SaaS with payment gateway, audit log and a read-only guardian portal.</tspan></text>
+<text x="24" y="1106" font-size="15" xml:space="preserve"><tspan fill="#565f89">  Django · DRF · PostgreSQL · React · TypeScript</tspan></text>
+<text x="24" y="1132" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">  github.com/Diniz-J/Diario-Escolar</tspan></text>
+<text x="24" y="1184" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">→ </tspan><tspan fill="#7dcfff" font-weight="700">homelab</tspan></text>
+<text x="24" y="1210" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">  Self-hosted k3s lab on Oracle Cloud Free Tier, provisioned with Terraform + Ansible via GitOps.</tspan></text>
+<text x="24" y="1236" font-size="15" xml:space="preserve"><tspan fill="#565f89">  Terraform · Ansible · k3s · GitOps</tspan></text>
+<text x="24" y="1262" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">  github.com/Diniz-J/homelab</tspan></text>
+<text x="24" y="1314" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">→ </tspan><tspan fill="#7dcfff" font-weight="700">whatsbot_ia</tspan></text>
+<text x="24" y="1340" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">  Multi-tenant WhatsApp SaaS — rule-based bot or grounded LLM, switched per tenant by config.</tspan></text>
+<text x="24" y="1366" font-size="15" xml:space="preserve"><tspan fill="#565f89">  Python · Django · Celery · Redis · PostgreSQL · WhatsApp Cloud API</tspan></text>
+<text x="24" y="1392" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">  github.com/Diniz-J/whatsbot_ia</tspan></text>
+<text x="24" y="1444" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">→ </tspan><tspan fill="#7dcfff" font-weight="700">estrofe_lm</tspan></text>
+<text x="24" y="1470" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">  Decoder-only GPT (~18M params) trained from scratch on Brazilian song lyrics.</tspan></text>
+<text x="24" y="1496" font-size="15" xml:space="preserve"><tspan fill="#565f89">  Python · PyTorch · tiktoken · Transformer</tspan></text>
+<text x="24" y="1522" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">  github.com/Diniz-J/estrofe_lm</tspan></text>
+<text x="24" y="1574" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">→ </tspan><tspan fill="#7dcfff" font-weight="700">lunna-speak</tspan></text>
+<text x="24" y="1600" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">  Offline BR-Portuguese voice dictation desktop app — local whisper.cpp, nothing leaves the machine.</tspan></text>
+<text x="24" y="1626" font-size="15" xml:space="preserve"><tspan fill="#565f89">  Go · Wails · whisper.cpp</tspan></text>
+<text x="24" y="1652" font-size="15" xml:space="preserve"><tspan fill="#7aa2f7">  github.com/Diniz-J/lunna-speak</tspan></text>
+<text x="24" y="1704" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#7dcfff">cat </tspan><tspan fill="#e0af68">contact.txt</tspan></text>
+<text x="24" y="1730" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">LinkedIn : linkedin.com/in/rodrigo-diniz-junior/</tspan></text>
+<text x="24" y="1756" font-size="15" xml:space="preserve"><tspan fill="#a9b1d6">GitHub   : github.com/Diniz-J</tspan></text>
+<text x="24" y="1808" font-size="15" xml:space="preserve"><tspan fill="#9ece6a">diniz@dev</tspan><tspan fill="#565f89">:</tspan><tspan fill="#7aa2f7">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#a9b1d6">█</tspan></text>
+</svg>
