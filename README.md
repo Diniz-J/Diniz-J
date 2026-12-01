@@ -5,33 +5,33 @@ Rodrigo Diniz · backend & infra dev who ships and keeps it running
 diniz@dev:~$ echo $ROLE
 backend & infrastructure engineer · devops enthusiast
 
-diniz@dev:~$ about description
+diniz@dev:~$ cat about/description
 Building production APIs and AWS infrastructure.
 Go-first mindset with clean architecture, async patterns,
 systems that dont break at 3am.
 
-diniz@dev:~$ about focus
+diniz@dev:~$ cat about/focus
 Scalable REST APIs · Observability · Cloud Infrastructure
 
-diniz@dev:~$ techstack languages
+diniz@dev:~$ cat stack/languages
 Go · Python · PHP
 
-diniz@dev:~$ techstack frameworks
+diniz@dev:~$ cat stack/frameworks
 Fiber · Gin · Mux · Django · FastAPI · Slim
 
-diniz@dev:~$ techstack databases
+diniz@dev:~$ cat stack/databases
 PostgreSQL · MySQL · MongoDB
 
-diniz@dev:~$ techstack infrastructure
+diniz@dev:~$ cat stack/infrastructure
 AWS · Oracle · Digital Ocean · Docker · Kubernetes · Terraform · Ansible
 
-diniz@dev:~$ techstack observability
+diniz@dev:~$ cat stack/observability
 Grafana · Loki · Prometheus · SonarQube · Sentry
 
-diniz@dev:~$ techstack ml
+diniz@dev:~$ cat stack/ml
 PyTorch · Transformer architecture · tiktoken · BPE tokenization · nanoGPT
 
-diniz@dev:~$ projects
+diniz@dev:~$ ls projects/
 → CRM-Terreiro
   Terreiro management API (members, events, attendance) on a modular layered Go backend.
   Go · Fiber v2 · MySQL · Docker
@@ -62,7 +62,7 @@ diniz@dev:~$ projects
   Go · Wails · whisper.cpp
   github.com/Diniz-J/lunna-speak
 
-diniz@dev:~$ contact
+diniz@dev:~$ cat contact.txt
 LinkedIn : linkedin.com/in/rodrigo-diniz-junior/
 GitHub   : github.com/Diniz-J
 
