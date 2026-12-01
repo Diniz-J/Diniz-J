@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img src="terminal.svg" alt="diniz@dev terminal" width="860"></a>
+  <a href="#-"><img src="terminal.svg" alt="diniz@dev terminal" width="860"></a>
 </p>
 
 <p align="center">
