@@ -1,60 +1,70 @@
-```powershell
-PS C:\dev\diniz> whoami
-diniz
+```bash
+diniz@dev:~$ whoami
+Rodrigo Diniz · backend & infra dev who ships and keeps it running
 
-PS C:\dev\diniz> $env:ROLE
-backend & infrastructure engineer · go enthusiast
+diniz@dev:~$ echo $ROLE
+backend & infrastructure engineer · devops enthusiast
 
-PS C:\dev\diniz> Get-About description
+diniz@dev:~$ about description
 Building production APIs and AWS infrastructure.
 Go-first mindset with clean architecture, async patterns,
-systems that dont break at 3am.
+systems that don't break at 3am.
 
-PS C:\dev\diniz> Get-About focus
+diniz@dev:~$ about focus
 Scalable REST APIs · Observability · Cloud Infrastructure
 
-PS C:\dev\diniz> Get-TechStack languages
-Go · Python
+diniz@dev:~$ techstack languages
+Go · Python · PHP
 
-PS C:\dev\diniz> Get-TechStack frameworks
-Fiber · Gin · Mux · Django · Django REST Framework
+diniz@dev:~$ techstack frameworks
+Fiber · Gin · Mux · Django · FastAPI · Slim
 
-PS C:\dev\diniz> Get-TechStack databases
-PostgreSQL · MariaDB · MySQL · MongoDB
+diniz@dev:~$ techstack databases
+PostgreSQL · MySQL · MongoDB
 
-PS C:\dev\diniz> Get-TechStack infrastructure
-AWS · Docker · Docker Compose · Render · Digital Ocean · Vercel
+diniz@dev:~$ techstack infrastructure
+AWS · Oracle · Digital Ocean · Docker · Kubernetes · Terraform · Ansible
 
-PS C:\dev\diniz> Get-TechStack observability
+diniz@dev:~$ techstack observability
 Grafana · Loki · Prometheus · SonarQube · Sentry
 
-PS C:\dev\diniz> Get-TechStack ml
+diniz@dev:~$ techstack ml
 PyTorch · Transformer architecture · tiktoken · BPE tokenization · nanoGPT
 
-PS C:\dev\diniz> Get-Projects
+diniz@dev:~$ projects
 → CRM-Terreiro
-  CRM for Afro-Brazilian religious communities (terreiros), built with layered architecture.
-  Go · MySQL · JWT · Docker · REST API · golang-migrate
+  Terreiro management API (members, events, attendance) on a modular layered Go backend.
+  Go · Fiber v2 · MySQL · Docker
   github.com/Diniz-J/CRM-Terreiro
 
 → Diario-Escolar
-  Multi-tenant for schools, built with RESTful architecture.
-  Python · PostgreSQL · JWT · Docker · Django · Render · Sentry · Vercel
+  Full-stack school SaaS with payment gateway, audit log and a read-only guardian portal.
+  Django · DRF · PostgreSQL · React · TypeScript
   github.com/Diniz-J/Diario-Escolar
 
+→ homelab
+  Self-hosted k3s lab on Oracle Cloud Free Tier, provisioned with Terraform + Ansible via GitOps.
+  Terraform · Ansible · k3s · GitOps
+  github.com/Diniz-J/homelab
+
 → whatsbot_ia
-  Multi-tenant WhatsApp automation SaaS for small businesses — one codebase, two attendance tiers (rule-based bot and grounded LLM) switched per tenant by config.
-  Python · Django · Django REST Framework · Celery · Redis · PostgreSQL · WhatsApp Cloud API
+  Multi-tenant WhatsApp SaaS — rule-based bot or grounded LLM, switched per tenant by config.
+  Python · Django · Celery · Redis · PostgreSQL · WhatsApp Cloud API
   github.com/Diniz-J/whatsbot_ia
 
 → estrofe_lm
-  Small Language Model (~18M params) with BPE tokenization and multi-artist Portuguese lyrics corpus. Successor of toylm_music.
-  Python · PyTorch · NumPy · tiktoken · Transformer architecture · BPE tokenization
+  Decoder-only GPT (~18M params) trained from scratch on Brazilian song lyrics.
+  Python · PyTorch · tiktoken · Transformer
   github.com/Diniz-J/estrofe_lm
 
-PS C:\dev\diniz> Get-Contact
+→ lunna-speak
+  Offline BR-Portuguese voice dictation desktop app — local whisper.cpp, nothing leaves the machine.
+  Go · Wails · whisper.cpp
+  github.com/Diniz-J/lunna-speak
+
+diniz@dev:~$ contact
 LinkedIn : linkedin.com/in/rodrigo-diniz-junior/
 GitHub   : github.com/Diniz-J
 
-PS C:\dev\diniz> _
+diniz@dev:~$ █
 ```
