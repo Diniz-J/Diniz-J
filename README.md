@@ -1,4 +1,4 @@
-```bash
+```console
 diniz@dev:~$ whoami
 Rodrigo Diniz · backend & infra dev who ships and keeps it running
 
