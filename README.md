@@ -8,7 +8,7 @@ backend & infrastructure engineer · devops enthusiast
 diniz@dev:~$ about description
 Building production APIs and AWS infrastructure.
 Go-first mindset with clean architecture, async patterns,
-systems that don't break at 3am.
+systems that dont break at 3am.
 
 diniz@dev:~$ about focus
 Scalable REST APIs · Observability · Cloud Infrastructure
